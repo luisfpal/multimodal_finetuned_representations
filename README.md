@@ -3,7 +3,9 @@
 [![NeurIPS 2026](https://img.shields.io/badge/NeurIPS%202026-OpenReview-8c1b13.svg)](https://openreview.net/forum?id=hWOJLeN1yx)
 [![arXiv](https://img.shields.io/badge/arXiv-2606.03871-b31b1b.svg)](https://arxiv.org/abs/2606.03871)
 [![Project page](https://img.shields.io/badge/Project-page-blue.svg)](https://luisfpal.github.io/multimodal_finetuned_representations/)
+[![Talk](https://img.shields.io/badge/Talk-video-e5484d.svg)](https://recorder-v3.slideslive.com/#/share?share=115158&s=cf9de24d-7698-47e3-9efc-3aa8c4a4a058)
 [![Slides](https://img.shields.io/badge/Slides-PDF-orange.svg)](https://luisfpal.github.io/papers/neurips/slides.pdf)
+[![Official code](https://img.shields.io/badge/Official%20code-MultimodalAbstraction-181717.svg?logo=github)](https://github.com/RitAreaSciencePark/MultimodalAbstraction)
 [![HF lbasile](https://img.shields.io/badge/%F0%9F%A4%97%20HF-lbasile-yellow.svg)](https://huggingface.co/lbasile)
 [![HF l11p](https://img.shields.io/badge/%F0%9F%A4%97%20HF-l11p-yellow.svg)](https://huggingface.co/l11p)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
@@ -11,9 +13,12 @@
 **Luis Palacios\*, Lorenzo Basile\*, Diego Doimo†, Alberto Cazzaniga†**  
 NeurIPS 2026 (poster) · Area Science Park, Trieste, Italy · \* Equal contribution. † Equal supervision.
 
-[**Paper**](https://openreview.net/forum?id=hWOJLeN1yx) · [**arXiv**](https://arxiv.org/abs/2606.03871) · [**Slides**](https://luisfpal.github.io/papers/neurips/slides.pdf) · [**Poster page**](https://neurips.cc/virtual/2026/poster/150518) · [**Project page**](https://luisfpal.github.io/multimodal_finetuned_representations/) · [**Models & data**](#models-and-data) · [**Citation**](#citation)
+[**Paper**](https://openreview.net/forum?id=hWOJLeN1yx) · [**arXiv**](https://arxiv.org/abs/2606.03871) · [**Talk**](https://recorder-v3.slideslive.com/#/share?share=115158&s=cf9de24d-7698-47e3-9efc-3aa8c4a4a058) · [**Slides**](https://luisfpal.github.io/papers/neurips/slides.pdf) · [**Poster page**](https://neurips.cc/virtual/2026/poster/150518) · [**Project page**](https://luisfpal.github.io/multimodal_finetuned_representations/) · [**Models & data**](#models-and-data) · [**Citation**](#citation)
 
 <p align="center"><img src="docs/static/images/teaser.png" width="85%" alt="Visual and textual abstractions align in the intermediate layers of VLMs"></p>
+
+> **Official code release:** [RitAreaSciencePark/MultimodalAbstraction](https://github.com/RitAreaSciencePark/MultimodalAbstraction), the polished version linked in the paper.
+> This repository is the unofficial research codebase, kept with its full development history.
 
 ## TL;DR
 
@@ -177,8 +182,8 @@ ablations, benchmark evaluation), and (3) plot. Open a launcher and review its c
 block (models, datasets, SLURM resources, output directories) before submitting it with `bash <launcher>`.
 Local (non-SLURM) scripts run directly, e.g. `bash shell/eval/run_local_evaluation.sh "lbasile/llava_7b"` (first set `PROJECT_ROOT` near the top of that script to your clone).
 
-Figure and table numbers below follow [arXiv v1](https://arxiv.org/abs/2606.03871v1). The camera-ready version renumbers them and
-links the code release at [RitAreaSciencePark/MultimodalAbstraction](https://github.com/RitAreaSciencePark/MultimodalAbstraction).
+Figure and table numbers below follow [arXiv v1](https://arxiv.org/abs/2606.03871v1). The camera-ready version renumbers them; its
+figure scripts are in the [official release](https://github.com/RitAreaSciencePark/MultimodalAbstraction).
 
 | Paper | Experiment | Launcher | Plot script |
 | ----- | ---------- | -------- | ----------- |
