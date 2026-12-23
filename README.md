@@ -1,15 +1,17 @@
 # Visual Instruction Tuning Aligns Modalities through Abstraction
 
+[![NeurIPS 2026](https://img.shields.io/badge/NeurIPS%202026-OpenReview-8c1b13.svg)](https://openreview.net/forum?id=hWOJLeN1yx)
 [![arXiv](https://img.shields.io/badge/arXiv-2606.03871-b31b1b.svg)](https://arxiv.org/abs/2606.03871)
 [![Project page](https://img.shields.io/badge/Project-page-blue.svg)](https://luisfpal.github.io/multimodal_finetuned_representations/)
+[![Slides](https://img.shields.io/badge/Slides-PDF-orange.svg)](https://luisfpal.github.io/papers/neurips/slides.pdf)
 [![HF lbasile](https://img.shields.io/badge/%F0%9F%A4%97%20HF-lbasile-yellow.svg)](https://huggingface.co/lbasile)
 [![HF l11p](https://img.shields.io/badge/%F0%9F%A4%97%20HF-l11p-yellow.svg)](https://huggingface.co/l11p)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 **Luis Palacios\*, Lorenzo Basile\*, Diego Doimo†, Alberto Cazzaniga†**  
-Area Science Park, Trieste, Italy · \* Equal contribution. † Equal supervision.
+NeurIPS 2026 (poster) · Area Science Park, Trieste, Italy · \* Equal contribution. † Equal supervision.
 
-[**Paper**](https://arxiv.org/abs/2606.03871) · [**Project page**](https://luisfpal.github.io/multimodal_finetuned_representations/) · [**Models & data**](#models-and-data) · [**Citation**](#citation)
+[**Paper**](https://openreview.net/forum?id=hWOJLeN1yx) · [**arXiv**](https://arxiv.org/abs/2606.03871) · [**Slides**](https://luisfpal.github.io/papers/neurips/slides.pdf) · [**Poster page**](https://neurips.cc/virtual/2026/poster/150518) · [**Project page**](https://luisfpal.github.io/multimodal_finetuned_representations/) · [**Models & data**](#models-and-data) · [**Citation**](#citation)
 
 <p align="center"><img src="docs/static/images/teaser.png" width="85%" alt="Visual and textual abstractions align in the intermediate layers of VLMs"></p>
 
@@ -175,6 +177,9 @@ ablations, benchmark evaluation), and (3) plot. Open a launcher and review its c
 block (models, datasets, SLURM resources, output directories) before submitting it with `bash <launcher>`.
 Local (non-SLURM) scripts run directly, e.g. `bash shell/eval/run_local_evaluation.sh "lbasile/llava_7b"` (first set `PROJECT_ROOT` near the top of that script to your clone).
 
+Figure and table numbers below follow [arXiv v1](https://arxiv.org/abs/2606.03871v1). The camera-ready version renumbers them and
+links the code release at [RitAreaSciencePark/MultimodalAbstraction](https://github.com/RitAreaSciencePark/MultimodalAbstraction).
+
 | Paper | Experiment | Launcher | Plot script |
 | ----- | ---------- | -------- | ----------- |
 | Fig. 2, 6, 8-11 | Multimodal layer skipping / cross-modal attention knockout | `shell/eval/launch_layer_ablation_multimodal.sh` | `plotting/diego/ablations_mm_tueplots.py` |
@@ -308,11 +313,12 @@ third_party/    Vendored Cambrian and ARO ("vision-language-models-are-bows") co
 ## Citation
 
 ```bibtex
-@article{palacios2026visual,
-  title   = {Visual Instruction Tuning Aligns Modalities through Abstraction},
-  author  = {Palacios, Luis and Basile, Lorenzo and Doimo, Diego and Cazzaniga, Alberto},
-  journal = {arXiv preprint arXiv:2606.03871},
-  year    = {2026}
+@inproceedings{palacios2026visual,
+  title     = {Visual Instruction Tuning Aligns Modalities through Abstraction},
+  author    = {Palacios, Luis and Basile, Lorenzo and Doimo, Diego and Cazzaniga, Alberto},
+  booktitle = {Advances in Neural Information Processing Systems (NeurIPS)},
+  year      = {2026},
+  url       = {https://openreview.net/forum?id=hWOJLeN1yx}
 }
 ```
 

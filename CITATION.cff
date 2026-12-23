@@ -18,7 +18,7 @@ authors:
     given-names: Alberto
     affiliation: "Area Science Park"
 preferred-citation:
-  type: article
+  type: conference-paper
   title: "Visual Instruction Tuning Aligns Modalities through Abstraction"
   authors:
     - family-names: Palacios
@@ -29,9 +29,9 @@ preferred-citation:
       given-names: Diego
     - family-names: Cazzaniga
       given-names: Alberto
-  journal: "arXiv preprint arXiv:2606.03871"
+  collection-title: "Advances in Neural Information Processing Systems (NeurIPS)"
   year: 2026
-  url: "https://arxiv.org/abs/2606.03871"
+  url: "https://openreview.net/forum?id=hWOJLeN1yx"
   identifiers:
     - type: other
       value: "arXiv:2606.03871"
